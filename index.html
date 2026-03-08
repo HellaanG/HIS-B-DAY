@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Boiler ❤️</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+
+<h1>Happy Birthday My Boiler ❤️</h1>
+
+<p class="subtitle">
+A small universe of love made just for you.
+</p>
+
+<div class="giftBox" onclick="openGift()">
+🎁
+</div>
+
+<p class="tapText">Tap the gift to open your birthday surprise</p>
+
+</div>
+
+<!-- MENU -->
+<div id="giftSection" class="hidden">
+
+<h2>Choose Your Surprise</h2>
+
+<div class="menu">
+<button onclick="startGame()">💖 Heart Game</button>
+<button onclick="showMusic()">🎵 Songs For You</button>
+</div>
+
+</div>
+
+<!-- MEMORY GAME -->
+<div id="gameSection" class="hidden">
+<h2>Find My Hearts</h2>
+<p>Match the hearts to unlock my secret message</p>
+<div id="memoryGame"></div>
+<p id="gameMessage"></p>
+</div>
+
+<!-- MUSIC -->
+<div id="musicSection" class="hidden">
+<h2>Songs That Remind Me Of You</h2>
+<button onclick="playSong('song1')">Our Song</button>
+<button onclick="playSong('song2')">Thinking Of You</button>
+<button onclick="playSong('song3')">Birthday Love</button>
+<button onclick="playSong('song4')">Love You Babe</button>
+<button onclick="playSong('song5')">Only You</button>
+<button onclick="playSong('song6')">For You </button>
+
+<audio id="song1" src="OUR SONG.mp3"></audio>
+<audio id="song2" src="THINKING OF YOU.mp3"></audio>
+<audio id="song3" src="BIRTHDAY LOVE.mp3"></audio>
+<audio id="song4" src="LOVE YOU BABE.mp3"></audio>
+<audio id="song5" src="ONLY YOU.mp3"></audio>
+<audio id="song6" src="FOR YOU.mp3"></audio>
+
+</div>
+
+<!-- LOVE LETTER -->
+<div id="finalMessage" class="hidden">
+<h2>💌 My Heart To You</h2>
+
+<p>
+Happy Birthday to the most special person in my life. My baby, my chellow, my adorable boiler… you are truly the most beautiful part of my world. From the day you came into my life, everything started to feel brighter, warmer, and more meaningful. Loving you has been the most beautiful journey of my life, because you turned ordinary moments into unforgettable memories. Your love gives me comfort, strength, and a happiness I never knew I needed.
+</p>
+
+<p>
+Even though distance keeps us apart, my heart always finds its way back to you. No matter how far we are, my heart will always belong to you and celebrate you today and every day. You are not just my boyfriend, you are my safe place, my peace, and the person who makes my world feel complete. Thank you for loving me, protecting me, and being the amazing man that you are.
+</p>
+
+<p>
+On your special day, I pray that this year brings you endless happiness, strength, success, and all the dreams you truly deserve. May your life always be filled with love, laughter, and beautiful moments. I hope your birthday is as wonderful and special as your heart.
+</p>
+
+<p>
+I’m so lucky and grateful to call you mine. Happy Birthday, my darling, my baby, my chellow, my sweet boiler. I love you more than words can ever explain, today, tomorrow, and always. ❤️🎂✨
+</p>
+</div>
+
+<canvas id="fireworks"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
